@@ -1,3 +1,4 @@
+# Git Words
 * **Repository (Repo):** A central digital folder where a project's files, code, and revision history are stored.
 * **Commit:** A saved snapshot of changes made to files in a repository at a specific point in time.
 * **Branch:** A separate line of development that lets you work on new features or fixes without affecting the main codebase.
